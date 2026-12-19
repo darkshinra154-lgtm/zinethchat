@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zenith Messenger</string>
+    <string name="app_tagline">Unified real-time messaging platform</string>
+    <string name="tab_chats">Chats</string>
+    <string name="tab_updates">Updates</string>
+    <string name="tab_communities">Communities</string>
+    <string name="tab_calls">Calls</string>
+    <string name="search_hint">Search chats, messages, channels...</string>
+    <string name="action_new_chat">New chat</string>
+    <string name="action_send">Send</string>
+    <string name="action_back">Back</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_login">Sign in</string>
+    <string name="action_register">Create account</string>
+    <string name="action_logout">Sign out</string>
+    <string name="action_forgot_password">Forgot password?</string>
+    <string name="status_online">Connected</string>
+    <string name="status_offline">Offline mode (local cache)</string>
+    <string name="status_connecting">Connecting to server...</string>
+    <string name="msg_empty_chats">No conversations yet. Tap New chat to begin!</string>
+    <string name="cd_app_logo">Zenith Messenger logo</string>
+    <string name="cd_attach_media">Attach media</string>
+    <string name="cd_voice_record">Record voice note</string>
+    <string name="cd_call_voice">Voice call</string>
+    <string name="cd_call_video">Video call</string>
+    <string name="cd_more_options">More options</string>
+</resources>

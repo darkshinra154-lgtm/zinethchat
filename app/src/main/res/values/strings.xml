@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zenith Messenger</string>
+    <string name="app_tagline">منصة مراسلة فورية متكاملة</string>
+    <string name="tab_chats">المحادثات</string>
+    <string name="tab_updates">التحديثات</string>
+    <string name="tab_communities">المجتمعات</string>
+    <string name="tab_calls">المكالمات</string>
+    <string name="search_hint">ابحث في المحادثات والرسائل والقنوات...</string>
+    <string name="action_new_chat">محادثة جديدة</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_login">تسجيل الدخول</string>
+    <string name="action_register">إنشاء حساب</string>
+    <string name="action_logout">تسجيل الخروج</string>
+    <string name="action_forgot_password">نسيت كلمة المرور؟</string>
+    <string name="status_online">متصل الآن</string>
+    <string name="status_offline">وضع عدم الاتصال (مزامنة محلية)</string>
+    <string name="status_connecting">جارٍ الاتصال بالخادم...</string>
+    <string name="msg_empty_chats">لا توجد محادثات بعد. اضغط على زر محادثة جديدة للبدء!</string>
+    <string name="cd_app_logo">شعار زينيث ماسنجر</string>
+    <string name="cd_attach_media">إرفاق وسائط</string>
+    <string name="cd_voice_record">تسجيل رسالة صوتية</string>
+    <string name="cd_call_voice">مكالمة صوتية</string>
+    <string name="cd_call_video">مكالمة فيديو</string>
+    <string name="cd_more_options">خيارات إضافية</string>
+</resources>

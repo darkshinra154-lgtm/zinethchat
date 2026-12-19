@@ -1,0 +1,6 @@
+{
+  "name": "Zenith Messenger",
+  "description": "Advanced Arabic/English messaging platform ecosystem with Android native app, Node.js server, Supabase schema, Bot SDK, and Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

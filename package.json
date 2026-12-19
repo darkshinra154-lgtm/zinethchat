@@ -1,0 +1,15 @@
+{
+  "name": "zenith-messenger-ecosystem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monorepo orchestrator for Zenith Messenger (Server, Dashboard, SDK, Supabase DB, Android)",
+  "type": "module",
+  "scripts": {
+    "start": "node start.js",
+    "dev": "npm --prefix server run dev",
+    "server": "npm --prefix server start",
+    "bots": "node sdk/examples/basic-bot.js",
+    "dashboard": "node start.js --dashboard-only",
+    "check": "node --check start.js && node --check server/server.js && node --check server/src/app.js && node --check sdk/index.js"
+  }
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zenith Messenger — لوحة التحكم</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="auth-screen" class="auth-wrapper">
+    <div class="auth-card">
+      <div class="brand-row">
+        <div class="brand-mark">Z</div>
+        <div>
+          <h1>Zenith Messenger</h1>
+          <p id="auth-subtitle" class="muted">لوحة تحكم المدير والمالك</p>
+        </div>
+      </div>
+      <form id="auth-form">
+        <label id="email-group" class="field hidden">
+          <span>البريد الإلكتروني للمالك</span>
+          <input id="admin-email" type="email" placeholder="owner@domain.com" autocomplete="email" />
+        </label>
+        <label class="field">
+          <span id="passcode-label">رمز مرور المدير</span>
+          <input id="admin-passcode" type="password" required minlength="8" autocomplete="current-password" />
+        </label>
+        <button id="auth-submit" type="submit" class="btn-primary">تسجيل الدخول</button>
+        <p id="auth-error" class="error-text" role="alert"></p>
+      </form>
+      <div class="auth-footer">
+        <button id="lang-toggle-auth" type="button" class="btn-ghost">English</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="app-shell" class="shell hidden">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <div class="brand-mark">Z</div>
+        <div>
+          <strong>ZENITH</strong>
+          <small class="muted">Admin Console</small>
+        </div>
+      </div>
+      <nav id="nav-list" class="nav-list"></nav>
+      <div class="sidebar-footer">
+        <button id="lang-toggle" type="button" class="btn-ghost">English</button>
+        <button id="logout-btn" type="button" class="btn-danger-outline">خروج</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <h2 id="page-title">نظرة عامة</h2>
+        <div class="topbar-meta">
+          <span id="conn-badge" class="badge">متصل بالخادم</span>
+          <button id="refresh-btn" type="button" class="btn-ghost">تحديث</button>
+        </div>
+      </header>
+      <section id="content-area" class="content-area"></section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

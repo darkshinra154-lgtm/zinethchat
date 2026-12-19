@@ -1,0 +1,16 @@
+{
+  "name": "@zenith-messenger/sdk",
+  "version": "1.0.0",
+  "description": "Official developer SDK for building bots, plugins, and integrations on Zenith Messenger",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
